@@ -1,10 +1,8 @@
 # stg (네임스페이스 todo-app-gemini-agent-stg) — 차트 기본값(charts/todo-app/values.yaml)과의 차이만 적는다
 environment: stg
-
 cleanup:
   # 원본은 "dev"(stg Sync 성공 후 dev 앱 삭제). Hook 이미지 alpine/k8s:1.33.13 과 GKE 1.36 의
   # 버전 차(지원 범위 ±1 초과) 때문에 Hook 을 끈다 → dev 앱은 남는다.
   removeEnvs: ""
-
 image:
-  tag: "prod" # 승격 PR 이 커밋 SHA 로 교체 (이 한 줄만 바뀜)
+  tag: "9f89feb2d4766ee153cde783bd6e75e2f5e2f5d1" # 승격 PR 이 커밋 SHA 로 교체 (이 한 줄만 바뀜)
