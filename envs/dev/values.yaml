@@ -1,0 +1,5 @@
+# dev (네임스페이스 todo-app-gemini-agent-dev) — 차트 기본값(charts/todo-app/values.yaml)과의 차이만 적는다
+environment: dev
+
+image:
+  tag: "prod" # 승격 PR 이 커밋 SHA 로 교체 (이 한 줄만 바뀜). 첫 배포는 HW1 에서 push 한 :prod
