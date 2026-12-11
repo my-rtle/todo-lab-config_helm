@@ -1,18 +1,14 @@
 # prod (네임스페이스 todo-app-gemini-agent-prod) — 차트 기본값(charts/todo-app/values.yaml)과의 차이만 적는다
 environment: prod
-
 cleanup:
   # 원본은 "dev stg". stg 와 같은 이유로 Hook 을 끈다.
   removeEnvs: ""
-
 image:
   # prod 는 GCP Artifact Registry 의 같은 이미지(CI 가 ghcr 와 GAR 에 같은 :<SHA> 를 push)
   repository: asia-northeast3-docker.pkg.dev/dahyun-woo-w4-261015-257e/dahyunwoo-repo/todo-gemini-agent-workflow
-  tag: "prod" # 승격 PR 이 커밋 SHA 로 교체 (이 한 줄만 바뀜)
-
+  tag: "9f89feb2d4766ee153cde783bd6e75e2f5e2f5d1" # 승격 PR 이 커밋 SHA 로 교체 (이 한 줄만 바뀜)
 service:
-  type: LoadBalancer           # 외부 IP (HTTP 80)
-
+  type: LoadBalancer # 외부 IP (HTTP 80)
 resources:
   limits:
     memory: 512Mi
